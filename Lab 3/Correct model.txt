@@ -1,0 +1,23 @@
+% 1. Transitions T 
+[
+    [s0, [s1, s0]],
+    [s1, [s2, s3]],
+    [s2, [s0]],
+    [s3, [s4]],
+    [s4, [s0]]
+].
+
+% 2. Labeling L 
+[
+    [s0, [car]],
+    [s1, [bike]],
+    [s2, [truck]],
+    [s3, [airplane]],
+    [s4, [helicopter]]
+].
+
+% 3. Initial Start State S
+s0.
+
+% 4. CTL Formula F - TRUE
+ef(truck).
