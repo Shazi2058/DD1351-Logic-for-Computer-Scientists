@@ -287,8 +287,8 @@ swipl -g "['run_all_tests.pl'], run_all_tests('../ctl_model_checker.pl')" -g hal
 
 | | Contribution |
 |---|---|
-| **Muhammad Shahwaiz Abbasi** | Labs 2 & 3 (shared) · Hemtal 1–4 |
-| **Husien Jewad** | Labs 2 & 3 (shared) |
+| **Muhammad Shahwaiz Abbasi** | Labs 1,2 & 3 (shared) · Hemtal 1–4 |
+| **Husien Jewad** | Labs 1,2 & 3 (shared) |
 
 Lab work was done in pairs with equal contribution; see each lab report for the detailed split.
 
