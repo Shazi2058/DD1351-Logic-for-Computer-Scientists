@@ -1,0 +1,23 @@
+% 1. Transitions T 
+[
+    [idles, [authenticatings, idles]],
+    [authenticatings, [granteds, errors]],
+    [granteds, [idles]],
+    [errors, [resettings]],
+    [resettings, [idles]]
+].
+
+% 2. Labeling L 
+[
+    [idles, [idle]],
+    [authenticatings, [authenticating]],
+    [granteds, [granted]],
+    [errors, [error]],
+    [resettings, [resetting]]
+].
+
+% 3. Initial Start State S
+idles.
+
+% 4. CTL Formula F true
+and(ef(granted), ef(error)).
